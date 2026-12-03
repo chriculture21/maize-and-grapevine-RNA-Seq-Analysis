@@ -10,7 +10,7 @@ The pipeline is divided into:
 -----------------------------------------------------------------------------------
 ## Workflow Summary
 1. **Preprocessing**
-   * Quality control and preparation of raw sequencing reads using fastQC for the quality control, and fastp for dapter trimming and filtering of low-quality reads
+   * Quality control and preparation of raw sequencing reads using fastQC for the quality control, and fastp for dapter trimming and filtering of low-quality reads. MultiQC is also used. 
 2. **Indexing**
    * Reference genome indexing for the subsequent alignment
 3. **Alignment**
@@ -32,7 +32,7 @@ The pipeline is divided into:
 ├── indexing.sh             # Genome indexing
 ├── alignment.sh            # Read alignment
 ├── featureCounts.sh        # Gene-level quantification
-└── analysis.R              # DESeq2 analysis and visualization
+└── RNA DeSeq Analysis.R              # DESeq2 analysis and visualization
 ```
 ## Requirements
 ### Bash tools
@@ -67,7 +67,7 @@ bash 4.featureCounts.sh
 ```
 ### 5. Perform statistical analysis in R
 ```r
-source("analysis.R")
+source("RNA DeSeq Analysis.R")
 ```
 --------------------------------------------------------------------------------
 
